@@ -7,6 +7,8 @@
 
 <p align="center">
   <a href="https://github.com/Second-Dawn-Lab/owll/releases/latest"><b>⬇ Download Owl-L for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Second-Dawn-Lab/snipmunk/releases/latest"><b>⬇ Download Snipmunk for Windows</b></a>
 </p>
 
 <p align="center">
@@ -17,13 +19,14 @@
 
 ## What is Second Dawn?
 
-Second Dawn builds **free, open-source desktop apps** that run **fully on your own computer**. No accounts, no subscriptions, no tracking, and your data never leaves your machine. Our apps are named after birds.
+Second Dawn builds **free, open-source desktop apps** that run **fully on your own computer**. No accounts, no subscriptions, no tracking, and your data never leaves your machine.
 
 ## Apps
 
 | App | What it does | Status |
 |---|---|---|
 | 🦉 **[Owl-L](https://github.com/Second-Dawn-Lab/owll)** | Offline translator: text, documents, Ctrl+C+C popups, screen-area translation, live captions and an optional local AI Quality mode | ✅ [Download](https://github.com/Second-Dawn-Lab/owll/releases/latest) (Windows 10/11) |
+| 🐿️ **[Snipmunk](https://github.com/Second-Dawn-Lab/snipmunk)** | Capture & collect: a screenshot clipboard with annotation, text recognition, quick redact, screen recording and step-by-step guides | ✅ [Download](https://github.com/Second-Dawn-Lab/snipmunk/releases/latest) (Windows 10/11) |
 | 🪹 **Nest** | One place to install, update and manage all Second Dawn apps | ⏳ Coming later |
 | ➕ *More coming* | Got an idea? Open an issue! | — |
 
@@ -40,6 +43,7 @@ Second Dawn builds **free, open-source desktop apps** that run **fully on your o
 | Repo | Purpose |
 |---|---|
 | [`owll`](https://github.com/Second-Dawn-Lab/owll) | Owl-L, the offline translator |
+| [`snipmunk`](https://github.com/Second-Dawn-Lab/snipmunk) | Snipmunk, screenshots, screen recording and step-by-step guides |
 | [`dawn-core`](https://github.com/Second-Dawn-Lab/dawn-core) | Shared Rust crates and TypeScript packages used by every app |
 | [`dawn-app-template`](https://github.com/Second-Dawn-Lab/dawn-app-template) | Starter for a new Second Dawn app |
 
