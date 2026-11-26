@@ -6,23 +6,15 @@
 <p align="center"><i>Software that rises again: free, offline, private.</i></p>
 
 <p align="center">
-  <a href="https://github.com/Second-Dawn-Lab/owll/releases/latest">
-    <img src="https://raw.githubusercontent.com/Second-Dawn-Lab/owll/main/assets/brand/Owl-L_app_icon.png" width="140" alt="Owl-L icon">
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Second-Dawn-Lab/snipmunk/releases/latest">
-    <img src="https://raw.githubusercontent.com/Second-Dawn-Lab/snipmunk/main/assets/icon/Snipmunk_logo.png" width="140" alt="Snipmunk icon">
-  </a>
+<a href="https://github.com/Second-Dawn-Lab/owll/releases/latest"><img src="https://raw.githubusercontent.com/Second-Dawn-Lab/owll/main/assets/brand/Owl-L_app_icon.png" height="150" align="middle" alt="Owl-L icon"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Second-Dawn-Lab/snipmunk/releases/latest"><img src="https://raw.githubusercontent.com/Second-Dawn-Lab/snipmunk/main/assets/icon/Snipmunk_logo.png" height="185" align="middle" alt="Snipmunk icon"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Second-Dawn-Lab/owll/releases/latest"><b>⬇️ Download Owl-L for Windows</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Second-Dawn-Lab/snipmunk/releases/latest"><b>⬇️ Download Snipmunk for Windows</b></a>
+<a href="https://github.com/Second-Dawn-Lab/owll/releases/latest"><b>⬇️ Download Owl-L for Windows</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Second-Dawn-Lab/snipmunk/releases/latest"><b>⬇️ Download Snipmunk for Windows</b></a>
 </p>
 
 <p align="center">
-  <sub>Owl-L: offline translator &nbsp;·&nbsp; Snipmunk: screenshot clipboard, recorder &amp; guide maker</sub>
+<sub>Owl-L: offline translator &nbsp;·&nbsp; Snipmunk: screenshot clipboard, recorder &amp; guide maker</sub>
 </p>
 
 ---
